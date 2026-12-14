@@ -1,63 +1,49 @@
+import enum
+import uuid
 from datetime import datetime
-from uuid import uuid4
+from typing import TYPE_CHECKING
 
-from sqlalchemy import DateTime, Float, ForeignKey, String, Text
-from sqlalchemy.orm import Mapped, mapped_column
+from sqlalchemy import JSON, DateTime, Enum, ForeignKey, Text, Uuid, func
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
 
+if TYPE_CHECKING:
+    from app.models.research_run import ResearchRun
+
+
+class ConflictResolutionStatus(enum.StrEnum):
+    OPEN = "OPEN"
+    SURFACED = "SURFACED"
+    RESOLVED_WITH_CAVEAT = "RESOLVED_WITH_CAVEAT"
+
 
 class Conflict(Base):
-    """Represents contradictory evidence associated with a claim."""
-
     __tablename__ = "conflicts"
 
-    id: Mapped[str] = mapped_column(
-        String(36),
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
         primary_key=True,
-        default=lambda: str(uuid4()),
+        default=uuid.uuid4,
     )
-
-    claim_id: Mapped[str] = mapped_column(
-        String(36),
-        ForeignKey("claims.id", ondelete="CASCADE"),
+    run_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("research_runs.id", ondelete="CASCADE"),
         nullable=False,
         index=True,
     )
-
-    supporting_evidence_id: Mapped[str] = mapped_column(
-        String(36),
-        ForeignKey("evidence.id", ondelete="CASCADE"),
+    claim_ids: Mapped[list[str]] = mapped_column(JSON, nullable=False, default=list)
+    description: Mapped[str] = mapped_column(Text, nullable=False)
+    resolution_status: Mapped[ConflictResolutionStatus] = mapped_column(
+        Enum(ConflictResolutionStatus, name="conflict_resolution_status"),
         nullable=False,
+        default=ConflictResolutionStatus.SURFACED,
     )
-
-    contradicting_evidence_id: Mapped[str] = mapped_column(
-        String(36),
-        ForeignKey("evidence.id", ondelete="CASCADE"),
-        nullable=False,
-    )
-
-    resolution_status: Mapped[str | None] = mapped_column(
-        String(50),
-        nullable=True,
-    )
-
-    preferred_evidence_id: Mapped[str | None] = mapped_column(
-        String(36),
-        nullable=True,
-    )
-
-    confidence: Mapped[float | None] = mapped_column(
-        Float,
-        nullable=True,
-    )
-
-    reasoning: Mapped[str | None] = mapped_column(
-        Text,
-        nullable=True,
-    )
-
-    detected_at: Mapped[datetime] = mapped_column(
+    uncertainty_note: Mapped[str | None] = mapped_column(Text, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),
         nullable=False,
+        server_default=func.now(),
     )
+
+    run: Mapped["ResearchRun"] = relationship("ResearchRun", back_populates="conflicts")

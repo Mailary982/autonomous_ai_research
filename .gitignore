@@ -29,3 +29,22 @@ postgres_data/
 dist/
 build/
 *.egg-info/
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and generated files
+*.sqlite
+*.sqlite3
+*.db
+*.log
+postgres_data/

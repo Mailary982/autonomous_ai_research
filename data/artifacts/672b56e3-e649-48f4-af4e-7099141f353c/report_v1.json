@@ -1,0 +1,50 @@
+{
+  "executive_summary": "Investigation of 'Evaluate pgvector hybrid search recall benefits' completed across 2 research tasks, ingesting 1 unique sources and 1 evidence excerpts. Of 1 extracted claims, 1 are fully SUPPORTED.",
+  "research_question_and_scope": "Objective: Evaluate pgvector hybrid search recall benefits\nConstraints: None specified\nSub-questions:\n- What verified evidence addresses the primary objective: Evaluate pgvector hybrid search recall benefits?\n- What quantitative metrics, benchmarks, or primary filings support these findings?\n- What risks, limitations, outdated data, or conflicting sources affect the conclusion?",
+  "methodology_and_source_policy": "Source policy: `public_web_safe`. External content was sanitized against prompt injection, deduplicated via SHA-256 content hashes, verified against stored evidence locators, and checked by the Citation Validator.",
+  "key_findings": [
+    {
+      "claim_id": "10c8a00c-8f55-4fd8-ad4e-eada1a89f7d5",
+      "statement": "pgvector hybrid search combines cosine similarity and lexical overlap for higher recall.",
+      "status": "SUPPORTED",
+      "confidence": 0.875,
+      "evidence_ids": [
+        "384cd327-9ccd-4026-9f5b-554080283266"
+      ]
+    }
+  ],
+  "evidence_backed_analysis": "- **SUPPORTED** (confidence 0.88): pgvector hybrid search combines cosine similarity and lexical overlap for higher recall. [ev:384cd327-9ccd-4026-9f5b-554080283266]",
+  "comparisons_matrix": [],
+  "risks_and_counterarguments": [
+    "Standard model, source freshness, and external data availability limitations apply."
+  ],
+  "conflicting_evidence_and_uncertainty": [
+    "No material source conflicts detected."
+  ],
+  "recommendations": [
+    "Review any CONFLICTED or OUTDATED claims in the Evidence Explorer before making high-stakes decisions.",
+    "Re-run targeted follow-up tasks if additional primary filings or real-time feeds are added to the allowlist."
+  ],
+  "open_questions_and_gaps": [
+    "No critical evidence gaps detected within the configured task scope."
+  ],
+  "sources": [
+    {
+      "source_id": "d4baf656-f9b9-4a21-8f90-208569b181a4",
+      "title": "pgvector Hybrid Search",
+      "uri": "seed://mirror-a",
+      "publisher": "Mirror A",
+      "source_type": "user_seed",
+      "authority_score": 0.8,
+      "published_at": null,
+      "retrieved_at": "2026-12-14T12:50:58.040996",
+      "content_hash": "71d7afc3101d2fdca19898628273112fba5218fbc588f066774997eeb4230546"
+    }
+  ],
+  "cited_evidence_ids": [
+    "384cd327-9ccd-4026-9f5b-554080283266"
+  ],
+  "cited_claim_ids": [
+    "10c8a00c-8f55-4fd8-ad4e-eada1a89f7d5"
+  ]
+}

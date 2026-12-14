@@ -1,16 +1,19 @@
-from enum import Enum
-from uuid import uuid4
+import enum
+import uuid
+from datetime import datetime
+from typing import TYPE_CHECKING
 
-from sqlalchemy import Enum as SQLEnum
-from sqlalchemy import Float, String, Text
-from sqlalchemy.orm import Mapped, mapped_column
+from sqlalchemy import DateTime, Enum, Float, ForeignKey, Integer, String, Text, Uuid, func
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
 
+if TYPE_CHECKING:
+    from app.models.evidence import Evidence
+    from app.models.research_run import ResearchRun
 
-class ClaimStatus(str, Enum):
-    """Verification state of a factual claim."""
 
+class ClaimStatus(enum.StrEnum):
     SUPPORTED = "SUPPORTED"
     PARTIALLY_SUPPORTED = "PARTIALLY_SUPPORTED"
     CONFLICTED = "CONFLICTED"
@@ -18,29 +21,89 @@ class ClaimStatus(str, Enum):
     OUTDATED = "OUTDATED"
 
 
-class Claim(Base):
-    """A factual statement produced during research."""
+class ClaimEvidenceRelationship(enum.StrEnum):
+    SUPPORTS = "supports"
+    CONTRADICTS = "contradicts"
+    QUALIFIES = "qualifies"
 
+
+class Claim(Base):
     __tablename__ = "claims"
 
-    id: Mapped[str] = mapped_column(
-        String(36),
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
         primary_key=True,
-        default=lambda: str(uuid4()),
+        default=uuid.uuid4,
     )
-
-    statement: Mapped[str] = mapped_column(
-        Text,
+    run_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("research_runs.id", ondelete="CASCADE"),
         nullable=False,
+        index=True,
     )
-
+    statement: Mapped[str] = mapped_column(Text, nullable=False)
     status: Mapped[ClaimStatus] = mapped_column(
-        SQLEnum(ClaimStatus),
+        Enum(ClaimStatus, name="claim_status"),
         nullable=False,
         default=ClaimStatus.UNSUPPORTED,
     )
-
-    confidence: Mapped[float | None] = mapped_column(
-        Float,
-        nullable=True,
+    confidence: Mapped[float] = mapped_column(Float, nullable=False, default=0.0)
+    confidence_rationale: Mapped[str | None] = mapped_column(Text, nullable=True)
+    verification_reason: Mapped[str | None] = mapped_column(Text, nullable=True)
+    importance: Mapped[int] = mapped_column(Integer, nullable=False, default=1)
+    created_by: Mapped[str] = mapped_column(String(100), nullable=False, default="analyst")
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        nullable=False,
+        server_default=func.now(),
     )
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        nullable=False,
+        server_default=func.now(),
+        onupdate=func.now(),
+    )
+
+    run: Mapped["ResearchRun"] = relationship("ResearchRun", back_populates="claims")
+    evidence_links: Mapped[list["ClaimEvidence"]] = relationship(
+        "ClaimEvidence",
+        back_populates="claim",
+        cascade="all, delete-orphan",
+        lazy="selectin",
+    )
+
+
+class ClaimEvidence(Base):
+    __tablename__ = "claim_evidence"
+
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        primary_key=True,
+        default=uuid.uuid4,
+    )
+    claim_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("claims.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True,
+    )
+    evidence_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("evidence.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True,
+    )
+    relationship_type: Mapped[ClaimEvidenceRelationship] = mapped_column(
+        Enum(ClaimEvidenceRelationship, name="claim_evidence_relationship"),
+        nullable=False,
+        default=ClaimEvidenceRelationship.SUPPORTS,
+    )
+    weight: Mapped[float] = mapped_column(Float, nullable=False, default=1.0)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        nullable=False,
+        server_default=func.now(),
+    )
+
+    claim: Mapped["Claim"] = relationship("Claim", back_populates="evidence_links")
+    evidence: Mapped["Evidence"] = relationship("Evidence", back_populates="claim_links")

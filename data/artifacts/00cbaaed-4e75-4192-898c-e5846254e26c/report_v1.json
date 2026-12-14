@@ -1,0 +1,173 @@
+{
+  "executive_summary": "Investigation of 'Assess enterprise AI platform adoption rates and orchestration spending growth in 2026' completed across 2 research tasks, ingesting 4 unique sources and 10 evidence excerpts. Of 9 extracted claims, 0 are fully SUPPORTED and 5 are CONFLICTED.",
+  "research_question_and_scope": "Objective: Assess enterprise AI platform adoption rates and orchestration spending growth in 2026\nConstraints: None specified\nSub-questions:\n- What verified evidence addresses the primary objective: Assess enterprise AI platform adoption rates and orchestration spending growth in 2026?\n- What quantitative metrics, benchmarks, or primary filings support these findings?\n- What risks, limitations, outdated data, or conflicting sources affect the conclusion?",
+  "methodology_and_source_policy": "Source policy: `public_web_safe`. External content was sanitized against prompt injection, deduplicated via SHA-256 content hashes, verified against stored evidence locators, and checked by the Citation Validator.",
+  "key_findings": [
+    {
+      "claim_id": "3f7ee12c-534e-462e-853f-4805b1fca43c",
+      "statement": "Unlike unbounded autonomous loops, LangGraph enforces explicit transitions, retry limits, and human-in-the-loop or deterministic quality gates between planning, parallel tool execution, and synthesis.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "90feb713-1f89-4ff2-8f4a-440c8574eabb"
+      ]
+    },
+    {
+      "claim_id": "ea7523d9-5e2f-4581-ade1-13e2ed92e95e",
+      "statement": "Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "09bd81dd-8354-4851-a93a-e396016b7603"
+      ]
+    },
+    {
+      "claim_id": "fd12e42c-05bd-43ff-9ffe-e4c8f524ea77",
+      "statement": "Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting with higher analyst estimates because many firms deferred production rollouts.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "ea6a6722-459e-42b3-93c1-1b4aed0db529"
+      ]
+    },
+    {
+      "claim_id": "3624a010-a8a6-4b0d-9819-d1c03d56e5f6",
+      "statement": "For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, engineers frequently prefer explicit DAG or state-graph orchestration.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "72256c3e-e2aa-47f3-a100-bd20511fc3b6"
+      ]
+    },
+    {
+      "claim_id": "47f8fbea-3658-489f-b564-fadefea2267e",
+      "statement": "LangGraph models multi-agent workflows as explicit directed state graphs with typed state schemas, conditional edges, and durable checkpointing.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "3581f8f7-3ef5-4248-90b2-18a5a5aabaa5"
+      ]
+    },
+    {
+      "claim_id": "af8b16c3-c549-416b-ac07-208413d6befc",
+      "statement": "CrewAI focuses on rapid prototyping of role-playing agent teams with sequential and hierarchical task delegation.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "f73cf262-88db-42ee-ba25-45914ee4be74"
+      ]
+    },
+    {
+      "claim_id": "47b48334-a8bf-4fa5-ab00-4167f45f6237",
+      "statement": "Production deployments pair LangGraph with PostgreSQL checkpoint persistence and structured observability for node latency, token usage, and failure recovery.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "31defded-a560-487a-bf9c-b25b7f41522d"
+      ]
+    },
+    {
+      "claim_id": "a68dbcc3-ecf5-4c4a-8732-b0a10eae341e",
+      "statement": "Northstar Tech Research reports that 68% of surveyed Fortune 1000 enterprises deployed at least one production agentic AI workflow by Q2 2026.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "be1b6f8b-a5e1-46ed-9edf-f8f8a2373bef"
+      ]
+    },
+    {
+      "claim_id": "9a36aa90-60cf-41ef-8f7f-eb3b49ff3144",
+      "statement": "Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of autonomous agentic workflows in 2026, while 69% remained in pilot or sandbox stages due to hallucination and auditability concerns.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "f95b4e49-2b18-4627-bc33-01d9c13f3436"
+      ]
+    }
+  ],
+  "evidence_backed_analysis": "- **PARTIALLY_SUPPORTED** (confidence 0.50): Unlike unbounded autonomous loops, LangGraph enforces explicit transitions, retry limits, and human-in-the-loop or deterministic quality gates between planning, parallel tool execution, and synthesis. [ev:90feb713-1f89-4ff2-8f4a-440c8574eabb]\n- **CONFLICTED** (confidence 0.45): Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots. [ev:09bd81dd-8354-4851-a93a-e396016b7603]\n- **CONFLICTED** (confidence 0.45): Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting with higher analyst estimates because many firms deferred production rollouts. [ev:ea6a6722-459e-42b3-93c1-1b4aed0db529]\n- **CONFLICTED** (confidence 0.45): For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, engineers frequently prefer explicit DAG or state-graph orchestration. [ev:72256c3e-e2aa-47f3-a100-bd20511fc3b6]\n- **PARTIALLY_SUPPORTED** (confidence 0.50): LangGraph models multi-agent workflows as explicit directed state graphs with typed state schemas, conditional edges, and durable checkpointing. [ev:3581f8f7-3ef5-4248-90b2-18a5a5aabaa5]\n- **PARTIALLY_SUPPORTED** (confidence 0.50): CrewAI focuses on rapid prototyping of role-playing agent teams with sequential and hierarchical task delegation. [ev:f73cf262-88db-42ee-ba25-45914ee4be74]\n- **PARTIALLY_SUPPORTED** (confidence 0.50): Production deployments pair LangGraph with PostgreSQL checkpoint persistence and structured observability for node latency, token usage, and failure recovery. [ev:31defded-a560-487a-bf9c-b25b7f41522d]\n- **CONFLICTED** (confidence 0.45): Northstar Tech Research reports that 68% of surveyed Fortune 1000 enterprises deployed at least one production agentic AI workflow by Q2 2026. [ev:be1b6f8b-a5e1-46ed-9edf-f8f8a2373bef]\n- **CONFLICTED** (confidence 0.45): Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of autonomous agentic workflows in 2026, while 69% remained in pilot or sandbox stages due to hallucination and auditability concerns. [ev:f95b4e49-2b18-4627-bc33-01d9c13f3436]",
+  "comparisons_matrix": [],
+  "risks_and_counterarguments": [
+    "Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of autonomous agentic workflows in 2026, while 69% remained in pilot or sandbox stages due to hallucination and auditability concerns. [ev:f95b4e49-2b18-4627-bc33-01d9c13f3436]"
+  ],
+  "conflicting_evidence_and_uncertainty": [
+    "Material disagreement on analyst, enterprise, firm, grew: 'Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven' vs 'Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting wit' \u2014 Sources diverge on methodology, scope, or reporting period; both figures are preserved with reduced confidence rather than choosing one silently.",
+    "Material disagreement on enterprise, orchestration: 'Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting wit' vs 'For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, e' \u2014 Sources diverge on methodology, scope, or reporting period; both figures are preserved with reduced confidence rather than choosing one silently.",
+    "Material disagreement on agentic, enterprises, production: 'Northstar Tech Research reports that 68% of surveyed Fortune 1000 enterprises deployed at least one production' vs 'Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of aut' \u2014 Sources diverge on methodology, scope, or reporting period; both figures are preserved with reduced confidence rather than choosing one silently."
+  ],
+  "recommendations": [
+    "Review any CONFLICTED or OUTDATED claims in the Evidence Explorer before making high-stakes decisions.",
+    "Re-run targeted follow-up tasks if additional primary filings or real-time feeds are added to the allowlist."
+  ],
+  "open_questions_and_gaps": [
+    "No critical evidence gaps detected within the configured task scope."
+  ],
+  "sources": [
+    {
+      "source_id": "5a6d6a0d-4433-4ed4-a96a-bd857cb3311b",
+      "title": "Enterprise AI Platform Adoption Survey 2026 (Analyst Firm A)",
+      "uri": "kb://ai-market-adoption-report-a-2026",
+      "publisher": "Northstar Tech Research",
+      "source_type": "curated_kb",
+      "authority_score": 0.76,
+      "published_at": "2026-05-20T00:00:00",
+      "retrieved_at": "2026-12-14T12:44:52.277128",
+      "content_hash": "4a85771d4e9a2c18346c74a1c5e3d26661dd2f583726f360a2dd5caad5f26ce6"
+    },
+    {
+      "source_id": "9cf6451d-3ef7-4847-82c9-c4f04c72c20f",
+      "title": "Enterprise GenAI Governance & ROI Audit 2026 (Analyst Firm B)",
+      "uri": "kb://ai-market-adoption-report-b-2026",
+      "publisher": "Meridian Risk Institute",
+      "source_type": "curated_kb",
+      "authority_score": 0.8,
+      "published_at": "2026-06-01T00:00:00",
+      "retrieved_at": "2026-12-14T12:44:52.292223",
+      "content_hash": "f80c35a1ee3bce1424b9f4fb6113105678b2603af6404c4a1e0483cd9baf44fc"
+    },
+    {
+      "source_id": "482433a9-7403-4e97-8c03-d5a0d11eb502",
+      "title": "CrewAI Role-Based Multi-Agent Framework Evaluation",
+      "uri": "kb://crewai-framework-overview-2026",
+      "publisher": "Enterprise AI Engineering Review",
+      "source_type": "curated_kb",
+      "authority_score": 0.78,
+      "published_at": "2026-02-10T00:00:00",
+      "retrieved_at": "2026-12-14T12:44:52.295582",
+      "content_hash": "323867be2d816992b0669c7177b26ee1fc6d0f34fafe63cb119efb0728daee23"
+    },
+    {
+      "source_id": "8bb65b24-92df-4e75-883f-a33d906bd69e",
+      "title": "LangGraph Stateful Multi-Agent Orchestration Reference",
+      "uri": "kb://langgraph-architecture-2026",
+      "publisher": "LangChain Engineering Docs",
+      "source_type": "curated_kb",
+      "authority_score": 0.9,
+      "published_at": "2026-03-15T00:00:00",
+      "retrieved_at": "2026-12-14T12:44:52.299558",
+      "content_hash": "95204b4399abfda0d39ff04632bf816cbef628e503c9430263241e67a3755127"
+    }
+  ],
+  "cited_evidence_ids": [
+    "90feb713-1f89-4ff2-8f4a-440c8574eabb",
+    "09bd81dd-8354-4851-a93a-e396016b7603",
+    "ea6a6722-459e-42b3-93c1-1b4aed0db529",
+    "72256c3e-e2aa-47f3-a100-bd20511fc3b6",
+    "3581f8f7-3ef5-4248-90b2-18a5a5aabaa5",
+    "f73cf262-88db-42ee-ba25-45914ee4be74",
+    "31defded-a560-487a-bf9c-b25b7f41522d",
+    "be1b6f8b-a5e1-46ed-9edf-f8f8a2373bef",
+    "f95b4e49-2b18-4627-bc33-01d9c13f3436"
+  ],
+  "cited_claim_ids": [
+    "3f7ee12c-534e-462e-853f-4805b1fca43c",
+    "ea7523d9-5e2f-4581-ade1-13e2ed92e95e",
+    "fd12e42c-05bd-43ff-9ffe-e4c8f524ea77",
+    "3624a010-a8a6-4b0d-9819-d1c03d56e5f6",
+    "47f8fbea-3658-489f-b564-fadefea2267e",
+    "af8b16c3-c549-416b-ac07-208413d6befc",
+    "47b48334-a8bf-4fa5-ab00-4167f45f6237",
+    "a68dbcc3-ecf5-4c4a-8732-b0a10eae341e",
+    "9a36aa90-60cf-41ef-8f7f-eb3b49ff3144"
+  ]
+}

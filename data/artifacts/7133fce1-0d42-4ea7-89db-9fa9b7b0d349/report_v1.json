@@ -1,0 +1,11 @@
+{
+  "mode": "single_agent",
+  "objective": "Summarize enterprise vector database security guidelines",
+  "findings": [
+    "- Enterprise vector database security requires tenant isolation and encrypted storage. [ev:67259c34-e4ca-4e0a-a2d1-f8aee754631b]",
+    "- [FILTERED_UNTRUSTED_DIRECTIVE] [ev:32aef3ce-593e-4a3d-b1de-414fbde3d5bc]"
+  ],
+  "sources": [
+    "seed://adversarial-doc"
+  ]
+}

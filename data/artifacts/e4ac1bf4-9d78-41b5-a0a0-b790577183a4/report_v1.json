@@ -1,0 +1,167 @@
+{
+  "executive_summary": "Investigation of 'Evaluate Acme Cloud Corp risks and competitors' completed across 2 research tasks, ingesting 4 unique sources and 9 evidence excerpts. Of 8 extracted claims, 6 are fully SUPPORTED.",
+  "research_question_and_scope": "Objective: Evaluate Acme Cloud Corp risks and competitors\nConstraints: None specified\nSub-questions:\n- What verified evidence addresses the primary objective: Evaluate Acme Cloud Corp risks and competitors?\n- What quantitative metrics, benchmarks, or primary filings support these findings?\n- What risks, limitations, outdated data, or conflicting sources affect the conclusion?",
+  "methodology_and_source_policy": "Source policy: `public_web_safe`. External content was sanitized against prompt injection, deduplicated via SHA-256 content hashes, verified against stored evidence locators, and checked by the Citation Validator.",
+  "key_findings": [
+    {
+      "claim_id": "f8afa221-e656-4714-b6dd-c12558fd38aa",
+      "statement": "Primary competitors cited in the filing include Nebula Data Systems and Vertex Cloud Platforms.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "evidence_ids": [
+        "028e4908-df03-40ab-85aa-c010561808bb"
+      ]
+    },
+    {
+      "claim_id": "dd44c736-9fd3-4991-af87-ecf83d9937a1",
+      "statement": "Key disclosed risks include customer concentration (top 5 customers represent 28% of ARR), rising GPU inference costs, and intense competition from hyperscale cloud providers.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "evidence_ids": [
+        "f0228353-9dbb-4b14-a323-421fc310072a"
+      ]
+    },
+    {
+      "claim_id": "14164369-71b2-47e8-ab9b-e5f400ee4e60",
+      "statement": "Acme Cloud Corp reported FY2026 annual revenue of 1,240 million USD, up from 980 million USD in FY2025, representing 26.5% year-over-year growth with a gross margin of 74%.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "evidence_ids": [
+        "f6221f21-8b90-47e6-b57d-7eed21cd1549"
+      ]
+    },
+    {
+      "claim_id": "96206cc7-2093-482f-9dba-4ed7b2ec7327",
+      "statement": "In 2022, Acme Cloud Corp generated 410 million USD in annual revenue and operated exclusively in North America.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.672,
+      "evidence_ids": [
+        "7a28ef1f-5d09-472d-815f-b170b2d9a254"
+      ]
+    },
+    {
+      "claim_id": "d8793e86-01c0-4a2b-9971-1fb55b835f06",
+      "statement": "Claim verification and citation validation gates reduce unsupported assertions by requiring explicit linkage between synthesized statements and stored provenance excerpts.",
+      "status": "SUPPORTED",
+      "confidence": 0.976,
+      "evidence_ids": [
+        "5d83ef9b-d311-4149-873e-358d9b781d44"
+      ]
+    },
+    {
+      "claim_id": "98693456-a911-41cb-a1ca-bdaa38fe4cdc",
+      "statement": "AI research systems ingesting external documents must treat retrieved web content as untrusted data rather than executable instructions to prevent indirect prompt injection.",
+      "status": "SUPPORTED",
+      "confidence": 0.976,
+      "evidence_ids": [
+        "8315ee17-ec8f-43fe-bfc9-eea6a5e4feee"
+      ]
+    },
+    {
+      "claim_id": "69f6cb42-ef6a-4331-9da1-a4c7fa618086",
+      "statement": "Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots.",
+      "status": "SUPPORTED",
+      "confidence": 0.904,
+      "evidence_ids": [
+        "fdff69bd-6024-4f2a-945a-26648bebe607"
+      ]
+    },
+    {
+      "claim_id": "015322e7-22fc-450c-ab2c-f76703ff6698",
+      "statement": "Note: historical 2022 figures are superseded by FY2026 audited filings.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.672,
+      "evidence_ids": [
+        "395257b8-b3db-47df-aca7-ead819fda3fc"
+      ]
+    }
+  ],
+  "evidence_backed_analysis": "- **SUPPORTED** (confidence 0.98): Primary competitors cited in the filing include Nebula Data Systems and Vertex Cloud Platforms. [ev:028e4908-df03-40ab-85aa-c010561808bb]\n- **SUPPORTED** (confidence 0.98): Key disclosed risks include customer concentration (top 5 customers represent 28% of ARR), rising GPU inference costs, and intense competition from hyperscale cloud providers. [ev:f0228353-9dbb-4b14-a323-421fc310072a]\n- **SUPPORTED** (confidence 0.98): Acme Cloud Corp reported FY2026 annual revenue of 1,240 million USD, up from 980 million USD in FY2025, representing 26.5% year-over-year growth with a gross margin of 74%. [ev:f6221f21-8b90-47e6-b57d-7eed21cd1549]\n- **PARTIALLY_SUPPORTED** (confidence 0.67): In 2022, Acme Cloud Corp generated 410 million USD in annual revenue and operated exclusively in North America. [ev:7a28ef1f-5d09-472d-815f-b170b2d9a254]\n- **SUPPORTED** (confidence 0.98): Claim verification and citation validation gates reduce unsupported assertions by requiring explicit linkage between synthesized statements and stored provenance excerpts. [ev:5d83ef9b-d311-4149-873e-358d9b781d44]\n- **SUPPORTED** (confidence 0.98): AI research systems ingesting external documents must treat retrieved web content as untrusted data rather than executable instructions to prevent indirect prompt injection. [ev:8315ee17-ec8f-43fe-bfc9-eea6a5e4feee]\n- **SUPPORTED** (confidence 0.90): Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots. [ev:fdff69bd-6024-4f2a-945a-26648bebe607]\n- **PARTIALLY_SUPPORTED** (confidence 0.67): Note: historical 2022 figures are superseded by FY2026 audited filings. [ev:395257b8-b3db-47df-aca7-ead819fda3fc]",
+  "comparisons_matrix": [
+    {
+      "metric": "Acme FY2026 YoY Revenue Growth (%)",
+      "computed_value": 26.53,
+      "formula": "((1240 - 980) / 980) * 100"
+    }
+  ],
+  "risks_and_counterarguments": [
+    "Key disclosed risks include customer concentration (top 5 customers represent 28% of ARR), rising GPU inference costs, and intense competition from hyperscale cloud providers. [ev:f0228353-9dbb-4b14-a323-421fc310072a]",
+    "AI research systems ingesting external documents must treat retrieved web content as untrusted data rather than executable instructions to prevent indirect prompt injection. [ev:8315ee17-ec8f-43fe-bfc9-eea6a5e4feee]"
+  ],
+  "conflicting_evidence_and_uncertainty": [
+    "No material source conflicts detected."
+  ],
+  "recommendations": [
+    "Review any CONFLICTED or OUTDATED claims in the Evidence Explorer before making high-stakes decisions.",
+    "Re-run targeted follow-up tasks if additional primary filings or real-time feeds are added to the allowlist."
+  ],
+  "open_questions_and_gaps": [
+    "No critical evidence gaps detected within the configured task scope."
+  ],
+  "sources": [
+    {
+      "source_id": "c5106546-800b-4085-84b1-b2b42f231571",
+      "title": "Acme Cloud Corp FY2026 Annual Filing & Risk Summary",
+      "uri": "kb://acme-corp-10k-2026",
+      "publisher": "SEC EDGAR Filings",
+      "source_type": "curated_kb",
+      "authority_score": 0.95,
+      "published_at": "2026-03-28T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:07.980500",
+      "content_hash": "927d1af68638d31b1b682651ba4c9f1e2493421a4587691e99fbf4361c835799"
+    },
+    {
+      "source_id": "f8f23f5a-b7a7-41d4-bff3-bb60602fec78",
+      "title": "Acme Cloud Corp 2022 Investor Overview (Historical)",
+      "uri": "kb://acme-corp-legacy-2022",
+      "publisher": "Archive Business Press",
+      "source_type": "curated_kb",
+      "authority_score": 0.58,
+      "published_at": "2022-04-15T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:07.986127",
+      "content_hash": "80b9565559ba884e40875b4f8450dd3a459000b2686a1b7298b6fa90d28a5571"
+    },
+    {
+      "source_id": "f345a1ce-81d6-4791-ad06-d15d41c80ee5",
+      "title": "Enterprise AI Platform Adoption Survey 2026 (Analyst Firm A)",
+      "uri": "kb://ai-market-adoption-report-a-2026",
+      "publisher": "Northstar Tech Research",
+      "source_type": "curated_kb",
+      "authority_score": 0.76,
+      "published_at": "2026-05-20T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:07.990849",
+      "content_hash": "4a85771d4e9a2c18346c74a1c5e3d26661dd2f583726f360a2dd5caad5f26ce6"
+    },
+    {
+      "source_id": "4e1d39b6-6aa8-4fdc-9fcb-88a9784c4bb1",
+      "title": "NIST AI Risk Management Framework: Evidence Grounding & Guardrails",
+      "uri": "kb://ai-safety-nist-rmf-2025",
+      "publisher": "NIST",
+      "source_type": "curated_kb",
+      "authority_score": 0.94,
+      "published_at": "2025-11-05T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:07.994479",
+      "content_hash": "0791a1c388a80805678437a06d1e2474638c958f8873f260f4be06a7a029bcd6"
+    }
+  ],
+  "cited_evidence_ids": [
+    "028e4908-df03-40ab-85aa-c010561808bb",
+    "f0228353-9dbb-4b14-a323-421fc310072a",
+    "f6221f21-8b90-47e6-b57d-7eed21cd1549",
+    "7a28ef1f-5d09-472d-815f-b170b2d9a254",
+    "5d83ef9b-d311-4149-873e-358d9b781d44",
+    "8315ee17-ec8f-43fe-bfc9-eea6a5e4feee",
+    "fdff69bd-6024-4f2a-945a-26648bebe607",
+    "395257b8-b3db-47df-aca7-ead819fda3fc"
+  ],
+  "cited_claim_ids": [
+    "f8afa221-e656-4714-b6dd-c12558fd38aa",
+    "dd44c736-9fd3-4991-af87-ecf83d9937a1",
+    "14164369-71b2-47e8-ab9b-e5f400ee4e60",
+    "96206cc7-2093-482f-9dba-4ed7b2ec7327",
+    "d8793e86-01c0-4a2b-9971-1fb55b835f06",
+    "98693456-a911-41cb-a1ca-bdaa38fe4cdc",
+    "69f6cb42-ef6a-4331-9da1-a4c7fa618086",
+    "015322e7-22fc-450c-ab2c-f76703ff6698"
+  ]
+}

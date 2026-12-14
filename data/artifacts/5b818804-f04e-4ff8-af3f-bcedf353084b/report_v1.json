@@ -1,0 +1,205 @@
+{
+  "executive_summary": "Investigation of 'Compare LangGraph and CrewAI for enterprise AI orchestration adoption' completed across 3 research tasks, ingesting 6 unique sources and 14 evidence excerpts. Of 10 extracted claims, 0 are fully SUPPORTED and 3 are CONFLICTED.",
+  "research_question_and_scope": "Objective: Compare LangGraph and CrewAI for enterprise AI orchestration adoption\nConstraints: None specified\nSub-questions:\n- What are the capabilities, architecture, and strengths of LangGraph?\n- What are the capabilities, architecture, and strengths of CrewAI?\n- What risks, limitations, or conflicting findings exist when comparing LangGraph and CrewAI?",
+  "methodology_and_source_policy": "Source policy: `public_web_safe`. External content was sanitized against prompt injection, deduplicated via SHA-256 content hashes, verified against stored evidence locators, and checked by the Citation Validator.",
+  "key_findings": [
+    {
+      "claim_id": "9a4a19b8-0547-42f3-bcc9-e5c62e8344fd",
+      "statement": "Production deployments pair LangGraph with PostgreSQL checkpoint persistence and structured observability for node latency, token usage, and failure recovery.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "04bfb39f-11dc-4147-be5d-816cc0df6a4b"
+      ]
+    },
+    {
+      "claim_id": "2537c335-24e1-4138-8c88-85669d1a1432",
+      "statement": "CrewAI offers built-in agent role abstractions and fast onboarding, while providing less fine-grained graph state control than explicit state-machine orchestrators like LangGraph.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "f352e4a4-0def-4d52-b04e-7ab3977b0a78"
+      ]
+    },
+    {
+      "claim_id": "5fb10f3e-471f-4142-a447-d60c7cdeb4b4",
+      "statement": "For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, engineers frequently prefer explicit DAG or state-graph orchestration.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "b4ab60d7-1457-4652-b371-cf44e24af8e4"
+      ]
+    },
+    {
+      "claim_id": "e114b579-90d0-418e-9888-2191a424a731",
+      "statement": "Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "6cbc29fc-5a84-4136-a596-72e581117f61"
+      ]
+    },
+    {
+      "claim_id": "ba388c0a-5c07-4a17-a805-00d2aebfe4b3",
+      "statement": "LangGraph models multi-agent workflows as explicit directed state graphs with typed state schemas, conditional edges, and durable checkpointing.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "bec035a7-2756-4853-89f3-b343e1fa5b5f"
+      ]
+    },
+    {
+      "claim_id": "58231a58-65c0-4e04-b608-e5607d566aa6",
+      "statement": "Unlike unbounded autonomous loops, LangGraph enforces explicit transitions, retry limits, and human-in-the-loop or deterministic quality gates between planning, parallel tool execution, and synthesis.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "f60f47dc-735b-4b96-81a3-85acfa255066"
+      ]
+    },
+    {
+      "claim_id": "93fcf825-8333-423e-b6d7-5e32fd064fac",
+      "statement": "FastAPI provides automatic OpenAPI schema validation through Pydantic v2 and supports asynchronous job submission backed by PostgreSQL state persistence and Redis task queues.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "a640fc14-7203-4058-9c92-3f39e8d83a7d"
+      ]
+    },
+    {
+      "claim_id": "89afc3f9-4e4a-463f-9545-0c3e676f203e",
+      "statement": "Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of autonomous agentic workflows in 2026, while 69% remained in pilot or sandbox stages due to hallucination and auditability concerns.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "aa6ded1e-aad9-4a05-9bcf-863d55a94c48"
+      ]
+    },
+    {
+      "claim_id": "0cee13a9-8705-4c2e-b339-0e3a966c40bc",
+      "statement": "CrewAI focuses on rapid prototyping of role-playing agent teams with sequential and hierarchical task delegation.",
+      "status": "PARTIALLY_SUPPORTED",
+      "confidence": 0.5,
+      "evidence_ids": [
+        "e51e1c5c-d400-4952-8f7a-ec670e3e4e24"
+      ]
+    },
+    {
+      "claim_id": "624d18d0-d353-4997-b9db-0ea78a983714",
+      "statement": "Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting with higher analyst estimates because many firms deferred production rollouts.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "28ded53d-cec3-47a2-bd0e-39f77766f79f"
+      ]
+    }
+  ],
+  "evidence_backed_analysis": "- **PARTIALLY_SUPPORTED** (confidence 0.50): Production deployments pair LangGraph with PostgreSQL checkpoint persistence and structured observability for node latency, token usage, and failure recovery. [ev:04bfb39f-11dc-4147-be5d-816cc0df6a4b]\n- **PARTIALLY_SUPPORTED** (confidence 0.50): CrewAI offers built-in agent role abstractions and fast onboarding, while providing less fine-grained graph state control than explicit state-machine orchestrators like LangGraph. [ev:f352e4a4-0def-4d52-b04e-7ab3977b0a78]\n- **CONFLICTED** (confidence 0.45): For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, engineers frequently prefer explicit DAG or state-graph orchestration. [ev:b4ab60d7-1457-4652-b371-cf44e24af8e4]\n- **CONFLICTED** (confidence 0.45): Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots. [ev:6cbc29fc-5a84-4136-a596-72e581117f61]\n- **PARTIALLY_SUPPORTED** (confidence 0.50): LangGraph models multi-agent workflows as explicit directed state graphs with typed state schemas, conditional edges, and durable checkpointing. [ev:bec035a7-2756-4853-89f3-b343e1fa5b5f]\n- **PARTIALLY_SUPPORTED** (confidence 0.50): Unlike unbounded autonomous loops, LangGraph enforces explicit transitions, retry limits, and human-in-the-loop or deterministic quality gates between planning, parallel tool execution, and synthesis. [ev:f60f47dc-735b-4b96-81a3-85acfa255066]\n- **PARTIALLY_SUPPORTED** (confidence 0.50): FastAPI provides automatic OpenAPI schema validation through Pydantic v2 and supports asynchronous job submission backed by PostgreSQL state persistence and Redis task queues. [ev:a640fc14-7203-4058-9c92-3f39e8d83a7d]\n- **PARTIALLY_SUPPORTED** (confidence 0.50): Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of autonomous agentic workflows in 2026, while 69% remained in pilot or sandbox stages due to hallucination and auditability concerns. [ev:aa6ded1e-aad9-4a05-9bcf-863d55a94c48]\n- **PARTIALLY_SUPPORTED** (confidence 0.50): CrewAI focuses on rapid prototyping of role-playing agent teams with sequential and hierarchical task delegation. [ev:e51e1c5c-d400-4952-8f7a-ec670e3e4e24]\n- **CONFLICTED** (confidence 0.45): Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting with higher analyst estimates because many firms deferred production rollouts. [ev:28ded53d-cec3-47a2-bd0e-39f77766f79f]",
+  "comparisons_matrix": [],
+  "risks_and_counterarguments": [
+    "Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of autonomous agentic workflows in 2026, while 69% remained in pilot or sandbox stages due to hallucination and auditability concerns. [ev:aa6ded1e-aad9-4a05-9bcf-863d55a94c48]"
+  ],
+  "conflicting_evidence_and_uncertainty": [
+    "Material disagreement on enterprise, orchestration: 'For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, e' vs 'Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting wit' \u2014 Sources diverge on methodology, scope, or reporting period; both figures are preserved with reduced confidence rather than choosing one silently.",
+    "Material disagreement on analyst, enterprise, firm, grew: 'Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven' vs 'Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting wit' \u2014 Sources diverge on methodology, scope, or reporting period; both figures are preserved with reduced confidence rather than choosing one silently."
+  ],
+  "recommendations": [
+    "Review any CONFLICTED or OUTDATED claims in the Evidence Explorer before making high-stakes decisions.",
+    "Re-run targeted follow-up tasks if additional primary filings or real-time feeds are added to the allowlist."
+  ],
+  "open_questions_and_gaps": [
+    "No critical evidence gaps detected within the configured task scope."
+  ],
+  "sources": [
+    {
+      "source_id": "1699448e-c44f-418f-903b-e52cad7850f4",
+      "title": "LangGraph Stateful Multi-Agent Orchestration Reference",
+      "uri": "kb://langgraph-architecture-2026",
+      "publisher": "LangChain Engineering Docs",
+      "source_type": "curated_kb",
+      "authority_score": 0.9,
+      "published_at": "2026-03-15T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:54.911630",
+      "content_hash": "95204b4399abfda0d39ff04632bf816cbef628e503c9430263241e67a3755127"
+    },
+    {
+      "source_id": "5fc244b6-14a1-4c65-a50e-7cc94c458d0a",
+      "title": "NIST AI Risk Management Framework: Evidence Grounding & Guardrails",
+      "uri": "kb://ai-safety-nist-rmf-2025",
+      "publisher": "NIST",
+      "source_type": "curated_kb",
+      "authority_score": 0.94,
+      "published_at": "2025-11-05T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:54.920315",
+      "content_hash": "0791a1c388a80805678437a06d1e2474638c958f8873f260f4be06a7a029bcd6"
+    },
+    {
+      "source_id": "b8f9e529-9516-46c9-95f4-ab046c379c29",
+      "title": "FastAPI Asynchronous Microservices & Observability Guide",
+      "uri": "kb://fastapi-production-patterns-2026",
+      "publisher": "Python Web Architecture Group",
+      "source_type": "curated_kb",
+      "authority_score": 0.84,
+      "published_at": "2026-01-18T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:54.925001",
+      "content_hash": "c4553266b9435620c294f8bdfbe61ad43b79db6b466c53195d3281631f6e6664"
+    },
+    {
+      "source_id": "111699f3-f5b5-4a52-81b6-227c155cbe27",
+      "title": "CrewAI Role-Based Multi-Agent Framework Evaluation",
+      "uri": "kb://crewai-framework-overview-2026",
+      "publisher": "Enterprise AI Engineering Review",
+      "source_type": "curated_kb",
+      "authority_score": 0.78,
+      "published_at": "2026-02-10T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:54.929692",
+      "content_hash": "323867be2d816992b0669c7177b26ee1fc6d0f34fafe63cb119efb0728daee23"
+    },
+    {
+      "source_id": "96ad0c66-9219-4ba0-9511-e7fb66b758d0",
+      "title": "Enterprise AI Platform Adoption Survey 2026 (Analyst Firm A)",
+      "uri": "kb://ai-market-adoption-report-a-2026",
+      "publisher": "Northstar Tech Research",
+      "source_type": "curated_kb",
+      "authority_score": 0.76,
+      "published_at": "2026-05-20T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:54.953439",
+      "content_hash": "4a85771d4e9a2c18346c74a1c5e3d26661dd2f583726f360a2dd5caad5f26ce6"
+    },
+    {
+      "source_id": "f07f0e25-495d-4b73-a70f-6dda84fb2bcd",
+      "title": "Enterprise GenAI Governance & ROI Audit 2026 (Analyst Firm B)",
+      "uri": "kb://ai-market-adoption-report-b-2026",
+      "publisher": "Meridian Risk Institute",
+      "source_type": "curated_kb",
+      "authority_score": 0.8,
+      "published_at": "2026-06-01T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:54.969829",
+      "content_hash": "f80c35a1ee3bce1424b9f4fb6113105678b2603af6404c4a1e0483cd9baf44fc"
+    }
+  ],
+  "cited_evidence_ids": [
+    "04bfb39f-11dc-4147-be5d-816cc0df6a4b",
+    "f352e4a4-0def-4d52-b04e-7ab3977b0a78",
+    "b4ab60d7-1457-4652-b371-cf44e24af8e4",
+    "6cbc29fc-5a84-4136-a596-72e581117f61",
+    "bec035a7-2756-4853-89f3-b343e1fa5b5f",
+    "f60f47dc-735b-4b96-81a3-85acfa255066",
+    "a640fc14-7203-4058-9c92-3f39e8d83a7d",
+    "aa6ded1e-aad9-4a05-9bcf-863d55a94c48",
+    "e51e1c5c-d400-4952-8f7a-ec670e3e4e24",
+    "28ded53d-cec3-47a2-bd0e-39f77766f79f"
+  ],
+  "cited_claim_ids": [
+    "9a4a19b8-0547-42f3-bcc9-e5c62e8344fd",
+    "2537c335-24e1-4138-8c88-85669d1a1432",
+    "5fb10f3e-471f-4142-a447-d60c7cdeb4b4",
+    "e114b579-90d0-418e-9888-2191a424a731",
+    "ba388c0a-5c07-4a17-a805-00d2aebfe4b3",
+    "58231a58-65c0-4e04-b608-e5607d566aa6",
+    "93fcf825-8333-423e-b6d7-5e32fd064fac",
+    "89afc3f9-4e4a-463f-9545-0c3e676f203e",
+    "0cee13a9-8705-4c2e-b339-0e3a966c40bc",
+    "624d18d0-d353-4997-b9db-0ea78a983714"
+  ]
+}

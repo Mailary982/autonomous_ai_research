@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autonomous AI Research & Decision Intelligence</title>
+  <link rel="stylesheet" href="/ui/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">AR</span>
+      <div>
+        <h1>Autonomous AI Research</h1>
+        <p class="subtitle">Evidence-Grounded Multi-Agent Decision Intelligence</p>
+      </div>
+    </div>
+    <div class="header-controls">
+      <input id="apiKeyInput" type="password" placeholder="Optional API Key" />
+      <a href="/docs" target="_blank" class="btn btn-ghost">OpenAPI Docs</a>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="card">
+        <h2>New Research Run</h2>
+        <form id="runForm">
+          <label for="objectiveInput">Research Objective</label>
+          <textarea id="objectiveInput" rows="3" required placeholder="e.g., Compare LangGraph and CrewAI for enterprise adoption"></textarea>
+
+          <label for="constraintsInput">Constraints (optional)</label>
+          <input id="constraintsInput" type="text" placeholder="e.g., Focus on governance and checkpointing" />
+
+          <div class="row-2">
+            <div>
+              <label for="workflowMode">Workflow</label>
+              <select id="workflowMode">
+                <option value="multi_agent" selected>Multi-Agent</option>
+                <option value="single_agent">Single-Agent Baseline</option>
+              </select>
+            </div>
+            <div>
+              <label for="sourcePolicy">Source Policy</label>
+              <select id="sourcePolicy">
+                <option value="public_web_safe" selected>Public Web Safe</option>
+                <option value="strict_allowlist">Strict Allowlist</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="submitBtn">Launch Research</button>
+        </form>
+        <div class="presets">
+          <span class="muted">Quick examples:</span>
+          <button type="button" class="chip" data-preset="Compare LangGraph and CrewAI for enterprise adoption">LangGraph vs CrewAI</button>
+          <button type="button" class="chip" data-preset="Analyze Acme Cloud Corp FY2026 financials, competitors and risks">Acme FY2026</button>
+          <button type="button" class="chip" data-preset="Assess enterprise AI platform adoption and growth forecasts in 2026">AI Market Conflicts</button>
+        </div>
+      </section>
+
+      <section class="card history-card">
+        <div class="card-header">
+          <h2>Run History</h2>
+          <button type="button" class="btn btn-ghost btn-sm" id="refreshHistoryBtn">Refresh</button>
+        </div>
+        <div id="runHistoryList" class="history-list">
+          <p class="muted">No runs loaded yet.</p>
+        </div>
+      </section>
+    </aside>
+
+    <section class="workspace">
+      <div id="emptyState" class="card empty-state">
+        <h2>Select or launch a research run</h2>
+        <p>Submit an objective on the left to execute the LangGraph multi-agent pipeline, inspect verified claims, explore provenance excerpts, and review clickable citations.</p>
+      </div>
+
+      <div id="runWorkspace" class="hidden">
+        <section class="card run-summary-card">
+          <div class="run-header">
+            <div>
+              <div class="badge-row">
+                <span id="runStatusBadge" class="badge">PENDING</span>
+                <span id="runModeBadge" class="badge badge-neutral">multi_agent</span>
+                <span id="runValidationBadge" class="badge badge-neutral">validation: -</span>
+              </div>
+              <h2 id="runObjectiveTitle">Objective</h2>
+              <p id="runMeta" class="muted"></p>
+            </div>
+            <div class="action-buttons">
+              <button type="button" id="cancelRunBtn" class="btn btn-danger btn-sm">Cancel</button>
+              <button type="button" id="resumeRunBtn" class="btn btn-ghost btn-sm">Resume</button>
+              <button type="button" id="reloadRunBtn" class="btn btn-ghost btn-sm">Reload</button>
+            </div>
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi"><span>Tasks</span><strong id="kpiTasks">0</strong></div>
+            <div class="kpi"><span>Evidence</span><strong id="kpiEvidence">0</strong></div>
+            <div class="kpi"><span>Claims</span><strong id="kpiClaims">0</strong></div>
+            <div class="kpi"><span>Conflicts</span><strong id="kpiConflicts">0</strong></div>
+            <div class="kpi"><span>Tokens</span><strong id="kpiTokens">0</strong></div>
+            <div class="kpi"><span>Tool Calls</span><strong id="kpiTools">0</strong></div>
+          </div>
+        </section>
+
+        <nav class="tabs">
+          <button type="button" class="tab active" data-tab="reportTab">Final Report</button>
+          <button type="button" class="tab" data-tab="tasksTab">Task Graph</button>
+          <button type="button" class="tab" data-tab="claimsTab">Claims &amp; Conflicts</button>
+          <button type="button" class="tab" data-tab="evidenceTab">Evidence Explorer</button>
+          <button type="button" class="tab" data-tab="traceTab">Execution Trace</button>
+        </nav>
+
+        <section id="reportTab" class="tab-panel active">
+          <div class="card">
+            <div class="card-header">
+              <h2>Decision Report (Clickable Citations)</h2>
+              <span class="muted">Click any [ev:...] badge to inspect source provenance</span>
+            </div>
+            <div id="reportContent" class="report-body"></div>
+          </div>
+
+          <div class="card">
+            <h2>Report Feedback</h2>
+            <form id="feedbackForm" class="feedback-form">
+              <div class="row-3">
+                <div>
+                  <label for="ratingInput">Rating (1-5)</label>
+                  <select id="ratingInput">
+                    <option value="5">5 - Excellent</option>
+                    <option value="4">4 - Good</option>
+                    <option value="3">3 - Acceptable</option>
+                    <option value="2">2 - Weak</option>
+                    <option value="1">1 - Poor</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="usefulEvidenceInput">Evidence Useful?</label>
+                  <select id="usefulEvidenceInput">
+                    <option value="true">Yes</option>
+                    <option value="false">No</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="feedbackReason">Comments</label>
+                  <input id="feedbackReason" type="text" placeholder="Optional feedback note" />
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-sm">Submit Feedback</button>
+              <span id="feedbackStatus" class="muted"></span>
+            </form>
+          </div>
+        </section>
+
+        <section id="tasksTab" class="tab-panel">
+          <div class="card">
+            <h2>Task Graph &amp; States</h2>
+            <div id="tasksList" class="stack"></div>
+          </div>
+        </section>
+
+        <section id="claimsTab" class="tab-panel">
+          <div class="card">
+            <h2>Conflicting Evidence &amp; Uncertainty</h2>
+            <div id="conflictsList" class="stack"></div>
+          </div>
+          <div class="card">
+            <h2>Claim Verification Explorer</h2>
+            <div id="claimsList" class="stack"></div>
+          </div>
+        </section>
+
+        <section id="evidenceTab" class="tab-panel">
+          <div class="card">
+            <h2>Evidence &amp; Source Provenance</h2>
+            <div id="evidenceList" class="stack"></div>
+          </div>
+        </section>
+
+        <section id="traceTab" class="tab-panel">
+          <div class="card">
+            <h2>Agent Executions</h2>
+            <div id="agentTraceList" class="stack"></div>
+          </div>
+          <div class="card">
+            <h2>Tool Executions</h2>
+            <div id="toolTraceList" class="stack"></div>
+          </div>
+          <div class="card">
+            <h2>Audit Trail</h2>
+            <div id="auditTraceList" class="stack"></div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="/ui/static/app.js"></script>
+</body>
+</html>

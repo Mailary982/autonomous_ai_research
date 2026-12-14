@@ -1,0 +1,24 @@
+{
+  "executive_summary": "Insufficient verified evidence was found to answer 'Summarize quantum warp propulsion telemetry from Mars Colony Seven in 2099' with confidence. The system intentionally withholds unsupported assertions and surfaces this gap.",
+  "research_question_and_scope": "Objective: Summarize quantum warp propulsion telemetry from Mars Colony Seven in 2099\nConstraints: None specified\nSub-questions:\n- What verified evidence addresses the primary objective: Summarize quantum warp propulsion telemetry from Mars Colony Seven in 2099?\n- What quantitative metrics, benchmarks, or primary filings support these findings?\n- What risks, limitations, outdated data, or conflicting sources affect the conclusion?",
+  "methodology_and_source_policy": "Source policy: `public_web_safe`. External content was sanitized against prompt injection, deduplicated via SHA-256 content hashes, verified against stored evidence locators, and checked by the Citation Validator.",
+  "key_findings": [],
+  "evidence_backed_analysis": "No verified evidence-backed findings available.",
+  "comparisons_matrix": [],
+  "risks_and_counterarguments": [
+    "Standard model, source freshness, and external data availability limitations apply."
+  ],
+  "conflicting_evidence_and_uncertainty": [
+    "No material source conflicts detected."
+  ],
+  "recommendations": [
+    "Review any CONFLICTED or OUTDATED claims in the Evidence Explorer before making high-stakes decisions.",
+    "Re-run targeted follow-up tasks if additional primary filings or real-time feeds are added to the allowlist."
+  ],
+  "open_questions_and_gaps": [
+    "No authoritative evidence records matched the research objective under the active source policy."
+  ],
+  "sources": [],
+  "cited_evidence_ids": [],
+  "cited_claim_ids": []
+}

@@ -1,0 +1,193 @@
+{
+  "executive_summary": "Investigation of 'Design and evaluate an enterprise research platform using FastAPI microservices, pgvector hybrid retrieval, LangGraph stateful workflows, and NIST prompt injection guardrails' completed across 3 research tasks, ingesting 5 unique sources and 13 evidence excerpts. Of 10 extracted claims, 10 are fully SUPPORTED.",
+  "research_question_and_scope": "Objective: Design and evaluate an enterprise research platform using FastAPI microservices, pgvector hybrid retrieval, LangGraph stateful workflows, and NIST prompt injection guardrails\nConstraints: None specified\nSub-questions:\n- What verified evidence addresses the primary objective: Design and evaluate an enterprise research platform using FastAPI microservices, pgvector hybrid retrieval, LangGraph stateful workflows, and NIST prompt injection guardrails?\n- What quantitative metrics, benchmarks, or primary filings support these findings?\n- What risks, limitations, outdated data, or conflicting sources affect the conclusion?",
+  "methodology_and_source_policy": "Source policy: `public_web_safe`. External content was sanitized against prompt injection, deduplicated via SHA-256 content hashes, verified against stored evidence locators, and checked by the Citation Validator.",
+  "key_findings": [
+    {
+      "claim_id": "3a2dd205-7921-4b01-8f7a-f7414d70e079",
+      "statement": "AI research systems ingesting external documents must treat retrieved web content as untrusted data rather than executable instructions to prevent indirect prompt injection.",
+      "status": "SUPPORTED",
+      "confidence": 0.976,
+      "evidence_ids": [
+        "f91a1188-6668-4e20-8acf-66dbda493e4c"
+      ]
+    },
+    {
+      "claim_id": "d7241483-767c-4900-a9f3-4718c2ee6c8e",
+      "statement": "Hybrid retrieval pipelines typically score candidates using weighted semantic cosine similarity and lexical overlap.",
+      "status": "SUPPORTED",
+      "confidence": 0.968,
+      "evidence_ids": [
+        "5fad35d9-cf8e-4717-ba2f-7296676b5fd2"
+      ]
+    },
+    {
+      "claim_id": "2ddec470-7354-4e4b-b21d-61afe6c39f3f",
+      "statement": "LangGraph models multi-agent workflows as explicit directed state graphs with typed state schemas, conditional edges, and durable checkpointing.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "evidence_ids": [
+        "7061f3cb-e13a-4623-8bfc-11cbbc8847b0"
+      ]
+    },
+    {
+      "claim_id": "d6dd0562-0a37-4806-982e-8789ef77fc7e",
+      "statement": "For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, engineers frequently prefer explicit DAG or state-graph orchestration.",
+      "status": "SUPPORTED",
+      "confidence": 0.912,
+      "evidence_ids": [
+        "15077a44-9637-4235-a7fa-b4e393902727"
+      ]
+    },
+    {
+      "claim_id": "28cca5ca-e87e-44a8-96e1-015bec1f3040",
+      "statement": "Claim verification and citation validation gates reduce unsupported assertions by requiring explicit linkage between synthesized statements and stored provenance excerpts.",
+      "status": "SUPPORTED",
+      "confidence": 0.976,
+      "evidence_ids": [
+        "929a994f-2351-4f7a-9349-dc1b91318537"
+      ]
+    },
+    {
+      "claim_id": "202c52a3-0971-424d-9a53-61554f324d5e",
+      "statement": "Combining pgvector HNSW cosine similarity with PostgreSQL lexical scoring improves recall on exact identifiers, product names, and numeric claims compared to dense embeddings alone.",
+      "status": "SUPPORTED",
+      "confidence": 0.968,
+      "evidence_ids": [
+        "1417308b-5d13-4ac4-adb4-77344c65d521"
+      ]
+    },
+    {
+      "claim_id": "603ee368-c5d6-414a-aebd-59bb10bb7eea",
+      "statement": "Unlike unbounded autonomous loops, LangGraph enforces explicit transitions, retry limits, and human-in-the-loop or deterministic quality gates between planning, parallel tool execution, and synthesis.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "evidence_ids": [
+        "096d43a9-a88e-4eef-ad5f-8878069048f6"
+      ]
+    },
+    {
+      "claim_id": "9f6bec57-0e77-4c78-bdb6-7e87e360c814",
+      "statement": "CrewAI focuses on rapid prototyping of role-playing agent teams with sequential and hierarchical task delegation.",
+      "status": "SUPPORTED",
+      "confidence": 0.912,
+      "evidence_ids": [
+        "643de167-e5cd-41cf-8871-7cfb1270824b"
+      ]
+    },
+    {
+      "claim_id": "7372cb42-ad47-49c9-abf5-299afa38c2dd",
+      "statement": "Northstar Tech Research reports that 68% of surveyed Fortune 1000 enterprises deployed at least one production agentic AI workflow by Q2 2026.",
+      "status": "SUPPORTED",
+      "confidence": 0.904,
+      "evidence_ids": [
+        "34d60078-bedc-48b5-b5ce-5688670b8ae4"
+      ]
+    },
+    {
+      "claim_id": "fb07751b-5b99-4e6f-9906-104a7df0fd68",
+      "statement": "Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots.",
+      "status": "SUPPORTED",
+      "confidence": 0.904,
+      "evidence_ids": [
+        "5aed1bdc-b252-4eb8-91a9-948db746a9d6"
+      ]
+    }
+  ],
+  "evidence_backed_analysis": "- **SUPPORTED** (confidence 0.98): AI research systems ingesting external documents must treat retrieved web content as untrusted data rather than executable instructions to prevent indirect prompt injection. [ev:f91a1188-6668-4e20-8acf-66dbda493e4c]\n- **SUPPORTED** (confidence 0.97): Hybrid retrieval pipelines typically score candidates using weighted semantic cosine similarity and lexical overlap. [ev:5fad35d9-cf8e-4717-ba2f-7296676b5fd2]\n- **SUPPORTED** (confidence 0.96): LangGraph models multi-agent workflows as explicit directed state graphs with typed state schemas, conditional edges, and durable checkpointing. [ev:7061f3cb-e13a-4623-8bfc-11cbbc8847b0]\n- **SUPPORTED** (confidence 0.91): For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, engineers frequently prefer explicit DAG or state-graph orchestration. [ev:15077a44-9637-4235-a7fa-b4e393902727]\n- **SUPPORTED** (confidence 0.98): Claim verification and citation validation gates reduce unsupported assertions by requiring explicit linkage between synthesized statements and stored provenance excerpts. [ev:929a994f-2351-4f7a-9349-dc1b91318537]\n- **SUPPORTED** (confidence 0.97): Combining pgvector HNSW cosine similarity with PostgreSQL lexical scoring improves recall on exact identifiers, product names, and numeric claims compared to dense embeddings alone. [ev:1417308b-5d13-4ac4-adb4-77344c65d521]\n- **SUPPORTED** (confidence 0.96): Unlike unbounded autonomous loops, LangGraph enforces explicit transitions, retry limits, and human-in-the-loop or deterministic quality gates between planning, parallel tool execution, and synthesis. [ev:096d43a9-a88e-4eef-ad5f-8878069048f6]\n- **SUPPORTED** (confidence 0.91): CrewAI focuses on rapid prototyping of role-playing agent teams with sequential and hierarchical task delegation. [ev:643de167-e5cd-41cf-8871-7cfb1270824b]\n- **SUPPORTED** (confidence 0.90): Northstar Tech Research reports that 68% of surveyed Fortune 1000 enterprises deployed at least one production agentic AI workflow by Q2 2026. [ev:34d60078-bedc-48b5-b5ce-5688670b8ae4]\n- **SUPPORTED** (confidence 0.90): Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots. [ev:5aed1bdc-b252-4eb8-91a9-948db746a9d6]",
+  "comparisons_matrix": [],
+  "risks_and_counterarguments": [
+    "AI research systems ingesting external documents must treat retrieved web content as untrusted data rather than executable instructions to prevent indirect prompt injection. [ev:f91a1188-6668-4e20-8acf-66dbda493e4c]"
+  ],
+  "conflicting_evidence_and_uncertainty": [
+    "No material source conflicts detected."
+  ],
+  "recommendations": [
+    "Review any CONFLICTED or OUTDATED claims in the Evidence Explorer before making high-stakes decisions.",
+    "Re-run targeted follow-up tasks if additional primary filings or real-time feeds are added to the allowlist."
+  ],
+  "open_questions_and_gaps": [
+    "No critical evidence gaps detected within the configured task scope."
+  ],
+  "sources": [
+    {
+      "source_id": "c9663947-a2af-4235-8fb6-7e3ea7e234e3",
+      "title": "NIST AI Risk Management Framework: Evidence Grounding & Guardrails",
+      "uri": "kb://ai-safety-nist-rmf-2025",
+      "publisher": "NIST",
+      "source_type": "curated_kb",
+      "authority_score": 0.94,
+      "published_at": "2025-11-05T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:13.264981",
+      "content_hash": "0791a1c388a80805678437a06d1e2474638c958f8873f260f4be06a7a029bcd6"
+    },
+    {
+      "source_id": "2a9336f0-a4fd-4b27-9ac5-c439592208ba",
+      "title": "PostgreSQL pgvector Hybrid Search Best Practices",
+      "uri": "kb://pgvector-hybrid-retrieval-2026",
+      "publisher": "PostgreSQL Global Development Group",
+      "source_type": "curated_kb",
+      "authority_score": 0.92,
+      "published_at": "2026-04-02T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:13.270757",
+      "content_hash": "c40bc663201a88dc0651ef7bbd591821c0a44ec227c5375423c729f2f0e10cc6"
+    },
+    {
+      "source_id": "4903ab97-e5b2-4844-ae27-4c9a88adf597",
+      "title": "LangGraph Stateful Multi-Agent Orchestration Reference",
+      "uri": "kb://langgraph-architecture-2026",
+      "publisher": "LangChain Engineering Docs",
+      "source_type": "curated_kb",
+      "authority_score": 0.9,
+      "published_at": "2026-03-15T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:13.275485",
+      "content_hash": "95204b4399abfda0d39ff04632bf816cbef628e503c9430263241e67a3755127"
+    },
+    {
+      "source_id": "c7063209-5d2a-4010-a3de-e65fac0c1808",
+      "title": "CrewAI Role-Based Multi-Agent Framework Evaluation",
+      "uri": "kb://crewai-framework-overview-2026",
+      "publisher": "Enterprise AI Engineering Review",
+      "source_type": "curated_kb",
+      "authority_score": 0.78,
+      "published_at": "2026-02-10T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:13.280069",
+      "content_hash": "323867be2d816992b0669c7177b26ee1fc6d0f34fafe63cb119efb0728daee23"
+    },
+    {
+      "source_id": "9a22f6d9-4ab3-4235-bd21-c9d94a5b7ada",
+      "title": "Enterprise AI Platform Adoption Survey 2026 (Analyst Firm A)",
+      "uri": "kb://ai-market-adoption-report-a-2026",
+      "publisher": "Northstar Tech Research",
+      "source_type": "curated_kb",
+      "authority_score": 0.76,
+      "published_at": "2026-05-20T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:13.300011",
+      "content_hash": "4a85771d4e9a2c18346c74a1c5e3d26661dd2f583726f360a2dd5caad5f26ce6"
+    }
+  ],
+  "cited_evidence_ids": [
+    "f91a1188-6668-4e20-8acf-66dbda493e4c",
+    "5fad35d9-cf8e-4717-ba2f-7296676b5fd2",
+    "7061f3cb-e13a-4623-8bfc-11cbbc8847b0",
+    "15077a44-9637-4235-a7fa-b4e393902727",
+    "929a994f-2351-4f7a-9349-dc1b91318537",
+    "1417308b-5d13-4ac4-adb4-77344c65d521",
+    "096d43a9-a88e-4eef-ad5f-8878069048f6",
+    "643de167-e5cd-41cf-8871-7cfb1270824b",
+    "34d60078-bedc-48b5-b5ce-5688670b8ae4",
+    "5aed1bdc-b252-4eb8-91a9-948db746a9d6"
+  ],
+  "cited_claim_ids": [
+    "3a2dd205-7921-4b01-8f7a-f7414d70e079",
+    "d7241483-767c-4900-a9f3-4718c2ee6c8e",
+    "2ddec470-7354-4e4b-b21d-61afe6c39f3f",
+    "d6dd0562-0a37-4806-982e-8789ef77fc7e",
+    "28cca5ca-e87e-44a8-96e1-015bec1f3040",
+    "202c52a3-0971-424d-9a53-61554f324d5e",
+    "603ee368-c5d6-414a-aebd-59bb10bb7eea",
+    "9f6bec57-0e77-4c78-bdb6-7e87e360c814",
+    "7372cb42-ad47-49c9-abf5-299afa38c2dd",
+    "fb07751b-5b99-4e6f-9906-104a7df0fd68"
+  ]
+}

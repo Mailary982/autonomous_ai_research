@@ -1,0 +1,178 @@
+{
+  "executive_summary": "Investigation of 'Verify the latest FY2026 revenue for Acme Cloud Corp vs historical 2022 archive' completed across 2 research tasks, ingesting 4 unique sources and 10 evidence excerpts. Of 9 extracted claims, 7 are fully SUPPORTED.",
+  "research_question_and_scope": "Objective: Verify the latest FY2026 revenue for Acme Cloud Corp vs historical 2022 archive\nConstraints: None specified\nSub-questions:\n- What verified evidence addresses the primary objective: Verify the latest FY2026 revenue for Acme Cloud Corp vs historical 2022 archive?\n- What quantitative metrics, benchmarks, or primary filings support these findings?\n- What risks, limitations, outdated data, or conflicting sources affect the conclusion?",
+  "methodology_and_source_policy": "Source policy: `public_web_safe`. External content was sanitized against prompt injection, deduplicated via SHA-256 content hashes, verified against stored evidence locators, and checked by the Citation Validator.",
+  "key_findings": [
+    {
+      "claim_id": "029b1425-b698-40df-b04b-ee26973363df",
+      "statement": "Acme Cloud Corp reported FY2026 annual revenue of 1,240 million USD, up from 980 million USD in FY2025, representing 26.5% year-over-year growth with a gross margin of 74%.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "evidence_ids": [
+        "83979f08-662d-45bc-a5e6-ed2d0c9e1177"
+      ]
+    },
+    {
+      "claim_id": "2a402bf7-ca56-4bf7-b3ee-3c14bcd8abc4",
+      "statement": "Primary competitors cited in the filing include Nebula Data Systems and Vertex Cloud Platforms.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "evidence_ids": [
+        "578bb31c-035a-44eb-83db-d563c1ac3d1d"
+      ]
+    },
+    {
+      "claim_id": "24a8fee8-d7f5-4213-90ab-99f03267e85b",
+      "statement": "In 2022, Acme Cloud Corp generated 410 million USD in annual revenue and operated exclusively in North America.",
+      "status": "OUTDATED",
+      "confidence": 0.612,
+      "evidence_ids": [
+        "628f25f4-2b69-4beb-afa1-087a22598ea9"
+      ]
+    },
+    {
+      "claim_id": "e47de2f3-518b-407a-8aa0-247f422ee870",
+      "statement": "Note: historical 2022 figures are superseded by FY2026 audited filings.",
+      "status": "OUTDATED",
+      "confidence": 0.612,
+      "evidence_ids": [
+        "cc1aa6d2-9639-47c6-b2f4-b97247985ab9"
+      ]
+    },
+    {
+      "claim_id": "96741ff0-2abe-4020-9317-c39d784eae7b",
+      "statement": "Key disclosed risks include customer concentration (top 5 customers represent 28% of ARR), rising GPU inference costs, and intense competition from hyperscale cloud providers.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "evidence_ids": [
+        "91e18a73-f5e2-46ae-8e50-5af37fd53e09"
+      ]
+    },
+    {
+      "claim_id": "c9d89184-a539-43a7-998c-97546c06ff6a",
+      "statement": "Production deployments pair LangGraph with PostgreSQL checkpoint persistence and structured observability for node latency, token usage, and failure recovery.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "evidence_ids": [
+        "27d23bf3-bfb8-4b41-83ab-bb39af0960a9"
+      ]
+    },
+    {
+      "claim_id": "345d0acc-4f74-40e7-a5ec-234c2b63a83c",
+      "statement": "Unlike unbounded autonomous loops, LangGraph enforces explicit transitions, retry limits, and human-in-the-loop or deterministic quality gates between planning, parallel tool execution, and synthesis.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "evidence_ids": [
+        "50b90b5e-97be-4c95-b21c-33c9fcbb662f"
+      ]
+    },
+    {
+      "claim_id": "1cd79ac9-00f9-409b-bc04-b648dcbc6b27",
+      "statement": "LangGraph models multi-agent workflows as explicit directed state graphs with typed state schemas, conditional edges, and durable checkpointing.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "evidence_ids": [
+        "2d536f45-39bc-4ece-b8c9-17b227d1cfb7"
+      ]
+    },
+    {
+      "claim_id": "5560ab44-1528-4098-a975-0ac2cabe8c87",
+      "statement": "Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots.",
+      "status": "SUPPORTED",
+      "confidence": 0.904,
+      "evidence_ids": [
+        "f8d85d42-c285-4f26-9bc8-e778ac47d0b6"
+      ]
+    }
+  ],
+  "evidence_backed_analysis": "- **SUPPORTED** (confidence 0.98): Acme Cloud Corp reported FY2026 annual revenue of 1,240 million USD, up from 980 million USD in FY2025, representing 26.5% year-over-year growth with a gross margin of 74%. [ev:83979f08-662d-45bc-a5e6-ed2d0c9e1177]\n- **SUPPORTED** (confidence 0.98): Primary competitors cited in the filing include Nebula Data Systems and Vertex Cloud Platforms. [ev:578bb31c-035a-44eb-83db-d563c1ac3d1d]\n- **OUTDATED** (confidence 0.61): In 2022, Acme Cloud Corp generated 410 million USD in annual revenue and operated exclusively in North America. [ev:628f25f4-2b69-4beb-afa1-087a22598ea9]\n- **OUTDATED** (confidence 0.61): Note: historical 2022 figures are superseded by FY2026 audited filings. [ev:cc1aa6d2-9639-47c6-b2f4-b97247985ab9]\n- **SUPPORTED** (confidence 0.98): Key disclosed risks include customer concentration (top 5 customers represent 28% of ARR), rising GPU inference costs, and intense competition from hyperscale cloud providers. [ev:91e18a73-f5e2-46ae-8e50-5af37fd53e09]\n- **SUPPORTED** (confidence 0.96): Production deployments pair LangGraph with PostgreSQL checkpoint persistence and structured observability for node latency, token usage, and failure recovery. [ev:27d23bf3-bfb8-4b41-83ab-bb39af0960a9]\n- **SUPPORTED** (confidence 0.96): Unlike unbounded autonomous loops, LangGraph enforces explicit transitions, retry limits, and human-in-the-loop or deterministic quality gates between planning, parallel tool execution, and synthesis. [ev:50b90b5e-97be-4c95-b21c-33c9fcbb662f]\n- **SUPPORTED** (confidence 0.96): LangGraph models multi-agent workflows as explicit directed state graphs with typed state schemas, conditional edges, and durable checkpointing. [ev:2d536f45-39bc-4ece-b8c9-17b227d1cfb7]\n- **SUPPORTED** (confidence 0.90): Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots. [ev:f8d85d42-c285-4f26-9bc8-e778ac47d0b6]",
+  "comparisons_matrix": [
+    {
+      "metric": "Acme FY2026 YoY Revenue Growth (%)",
+      "computed_value": 26.53,
+      "formula": "((1240 - 980) / 980) * 100"
+    }
+  ],
+  "risks_and_counterarguments": [
+    "Key disclosed risks include customer concentration (top 5 customers represent 28% of ARR), rising GPU inference costs, and intense competition from hyperscale cloud providers. [ev:91e18a73-f5e2-46ae-8e50-5af37fd53e09]"
+  ],
+  "conflicting_evidence_and_uncertainty": [
+    "Outdated source warning for claim 'In 2022, Acme Cloud Corp generated 410 million USD in annual revenue and operated exclusiv': Supporting source is 4.7 years old on a time-sensitive query.",
+    "Outdated source warning for claim 'Note: historical 2022 figures are superseded by FY2026 audited filings.': Supporting source is 4.7 years old on a time-sensitive query."
+  ],
+  "recommendations": [
+    "Review any CONFLICTED or OUTDATED claims in the Evidence Explorer before making high-stakes decisions.",
+    "Re-run targeted follow-up tasks if additional primary filings or real-time feeds are added to the allowlist."
+  ],
+  "open_questions_and_gaps": [
+    "No critical evidence gaps detected within the configured task scope."
+  ],
+  "sources": [
+    {
+      "source_id": "27414696-d073-441d-b78c-1cab918763cb",
+      "title": "Acme Cloud Corp 2022 Investor Overview (Historical)",
+      "uri": "kb://acme-corp-legacy-2022",
+      "publisher": "Archive Business Press",
+      "source_type": "curated_kb",
+      "authority_score": 0.58,
+      "published_at": "2022-04-15T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:13.056538",
+      "content_hash": "80b9565559ba884e40875b4f8450dd3a459000b2686a1b7298b6fa90d28a5571"
+    },
+    {
+      "source_id": "f8b13a04-178e-4d57-a51e-982ba9bf0ba7",
+      "title": "Acme Cloud Corp FY2026 Annual Filing & Risk Summary",
+      "uri": "kb://acme-corp-10k-2026",
+      "publisher": "SEC EDGAR Filings",
+      "source_type": "curated_kb",
+      "authority_score": 0.95,
+      "published_at": "2026-03-28T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:13.062043",
+      "content_hash": "927d1af68638d31b1b682651ba4c9f1e2493421a4587691e99fbf4361c835799"
+    },
+    {
+      "source_id": "3206f778-93d1-486a-b33e-76451d42fcf4",
+      "title": "Enterprise AI Platform Adoption Survey 2026 (Analyst Firm A)",
+      "uri": "kb://ai-market-adoption-report-a-2026",
+      "publisher": "Northstar Tech Research",
+      "source_type": "curated_kb",
+      "authority_score": 0.76,
+      "published_at": "2026-05-20T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:13.066512",
+      "content_hash": "4a85771d4e9a2c18346c74a1c5e3d26661dd2f583726f360a2dd5caad5f26ce6"
+    },
+    {
+      "source_id": "71192f58-c639-499b-ac45-0b3ba6b43874",
+      "title": "LangGraph Stateful Multi-Agent Orchestration Reference",
+      "uri": "kb://langgraph-architecture-2026",
+      "publisher": "LangChain Engineering Docs",
+      "source_type": "curated_kb",
+      "authority_score": 0.9,
+      "published_at": "2026-03-15T00:00:00",
+      "retrieved_at": "2026-12-14T12:50:13.072007",
+      "content_hash": "95204b4399abfda0d39ff04632bf816cbef628e503c9430263241e67a3755127"
+    }
+  ],
+  "cited_evidence_ids": [
+    "83979f08-662d-45bc-a5e6-ed2d0c9e1177",
+    "578bb31c-035a-44eb-83db-d563c1ac3d1d",
+    "628f25f4-2b69-4beb-afa1-087a22598ea9",
+    "cc1aa6d2-9639-47c6-b2f4-b97247985ab9",
+    "91e18a73-f5e2-46ae-8e50-5af37fd53e09",
+    "27d23bf3-bfb8-4b41-83ab-bb39af0960a9",
+    "50b90b5e-97be-4c95-b21c-33c9fcbb662f",
+    "2d536f45-39bc-4ece-b8c9-17b227d1cfb7",
+    "f8d85d42-c285-4f26-9bc8-e778ac47d0b6"
+  ],
+  "cited_claim_ids": [
+    "029b1425-b698-40df-b04b-ee26973363df",
+    "2a402bf7-ca56-4bf7-b3ee-3c14bcd8abc4",
+    "24a8fee8-d7f5-4213-90ab-99f03267e85b",
+    "e47de2f3-518b-407a-8aa0-247f422ee870",
+    "96741ff0-2abe-4020-9317-c39d784eae7b",
+    "c9d89184-a539-43a7-998c-97546c06ff6a",
+    "345d0acc-4f74-40e7-a5ec-234c2b63a83c",
+    "1cd79ac9-00f9-409b-bc04-b648dcbc6b27",
+    "5560ab44-1528-4098-a975-0ac2cabe8c87"
+  ]
+}

@@ -1,60 +1,54 @@
+import uuid
 from datetime import datetime
-from uuid import uuid4
+from typing import TYPE_CHECKING, Any
 
-from sqlalchemy import DateTime, String, Text
-from sqlalchemy.orm import Mapped, mapped_column
+from sqlalchemy import JSON, DateTime, Float, ForeignKey, String, Text, Uuid, func
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
 
+if TYPE_CHECKING:
+    from app.models.evidence import Evidence
+    from app.models.research_run import ResearchRun
+
 
 class Source(Base):
-    """A source discovered or fetched during research."""
-
     __tablename__ = "sources"
 
-    id: Mapped[str] = mapped_column(
-        String(36),
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
         primary_key=True,
-        default=lambda: str(uuid4()),
+        default=uuid.uuid4,
     )
-
-    uri: Mapped[str] = mapped_column(
-        Text,
+    run_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("research_runs.id", ondelete="CASCADE"),
         nullable=False,
+        index=True,
     )
-
-    title: Mapped[str | None] = mapped_column(
-        Text,
-        nullable=True,
-    )
-
-    publisher: Mapped[str | None] = mapped_column(
-        String(255),
-        nullable=True,
-    )
-
-    published_at: Mapped[datetime | None] = mapped_column(
-        DateTime(timezone=True),
-        nullable=True,
-    )
-
+    uri: Mapped[str] = mapped_column(String(2048), nullable=False)
+    title: Mapped[str] = mapped_column(String(512), nullable=False)
+    publisher: Mapped[str] = mapped_column(String(255), nullable=False, default="unknown")
+    source_type: Mapped[str] = mapped_column(String(64), nullable=False, default="web")
+    published_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     retrieved_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),
         nullable=False,
+        server_default=func.now(),
     )
-
-    source_type: Mapped[str] = mapped_column(
-        String(50),
+    content_hash: Mapped[str] = mapped_column(String(64), nullable=False, index=True)
+    authority_score: Mapped[float] = mapped_column(Float, nullable=False, default=0.5)
+    raw_text: Mapped[str] = mapped_column(Text, nullable=False, default="")
+    metadata_json: Mapped[dict[str, Any] | None] = mapped_column(JSON, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
         nullable=False,
-        default="web",
+        server_default=func.now(),
     )
 
-    content_hash: Mapped[str | None] = mapped_column(
-        String(64),
-        nullable=True,
-    )
-
-    authority_metadata: Mapped[str | None] = mapped_column(
-        Text,
-        nullable=True,
+    run: Mapped["ResearchRun"] = relationship("ResearchRun", back_populates="sources")
+    evidence_items: Mapped[list["Evidence"]] = relationship(
+        "Evidence",
+        back_populates="source",
+        cascade="all, delete-orphan",
     )

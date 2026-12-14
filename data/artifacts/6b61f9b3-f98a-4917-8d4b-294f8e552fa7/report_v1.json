@@ -1,0 +1,180 @@
+{
+  "executive_summary": "Investigation of 'Assess enterprise AI platform adoption rates and spending growth in 2026' completed across 2 research tasks, ingesting 4 unique sources and 10 evidence excerpts. Of 9 extracted claims, 4 are fully SUPPORTED and 5 are CONFLICTED.",
+  "research_question_and_scope": "Objective: Assess enterprise AI platform adoption rates and spending growth in 2026\nConstraints: None specified\nSub-questions:\n- What verified evidence addresses the primary objective: Assess enterprise AI platform adoption rates and spending growth in 2026?\n- What quantitative metrics, benchmarks, or primary filings support these findings?\n- What risks, limitations, outdated data, or conflicting sources affect the conclusion?",
+  "methodology_and_source_policy": "Source policy: `public_web_safe`. External content was sanitized against prompt injection, deduplicated via SHA-256 content hashes, verified against stored evidence locators, and checked by the Citation Validator.",
+  "key_findings": [
+    {
+      "claim_id": "16660d37-6d4a-431e-bb5c-f6fc06b48009",
+      "statement": "Primary competitors cited in the filing include Nebula Data Systems and Vertex Cloud Platforms.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "evidence_ids": [
+        "9427fd1a-1607-4f06-a6ff-44e258ed73dc"
+      ]
+    },
+    {
+      "claim_id": "1f251368-9737-49ef-893e-cb5e2d744292",
+      "statement": "Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "cdc89ab7-971e-4c6b-82e7-a1a7cb2726ad"
+      ]
+    },
+    {
+      "claim_id": "187d4764-2791-4155-9bf2-b12c21153274",
+      "statement": "Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting with higher analyst estimates because many firms deferred production rollouts.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "11a59701-4a8e-4ed5-be8b-18ea6a343f23"
+      ]
+    },
+    {
+      "claim_id": "420c9a03-12e4-4b8c-b3bd-42f3556257ca",
+      "statement": "For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, engineers frequently prefer explicit DAG or state-graph orchestration.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "263a997c-39a1-479d-b320-5117e3357003"
+      ]
+    },
+    {
+      "claim_id": "de1e7942-b0f4-40b9-bae3-92eeca7ccf95",
+      "statement": "Acme Cloud Corp reported FY2026 annual revenue of 1,240 million USD, up from 980 million USD in FY2025, representing 26.5% year-over-year growth with a gross margin of 74%.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "evidence_ids": [
+        "788bf5aa-5407-46a6-b621-f2f3312cb642"
+      ]
+    },
+    {
+      "claim_id": "f4f5279d-84f0-4965-9837-106c48adfbaf",
+      "statement": "Key disclosed risks include customer concentration (top 5 customers represent 28% of ARR), rising GPU inference costs, and intense competition from hyperscale cloud providers.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "evidence_ids": [
+        "06a27793-3baa-4b62-8cf9-8834f5e5d8e6"
+      ]
+    },
+    {
+      "claim_id": "372ad926-9dd9-4fd3-8d05-8ec4e5cb03fc",
+      "statement": "CrewAI focuses on rapid prototyping of role-playing agent teams with sequential and hierarchical task delegation.",
+      "status": "SUPPORTED",
+      "confidence": 0.912,
+      "evidence_ids": [
+        "815b79b3-52a0-4490-8094-50410b7642d7"
+      ]
+    },
+    {
+      "claim_id": "13c23488-bb06-4844-a6a2-a24d6e6ae06b",
+      "statement": "Northstar Tech Research reports that 68% of surveyed Fortune 1000 enterprises deployed at least one production agentic AI workflow by Q2 2026.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "c8f7f00f-d348-4d92-8ab0-3758a1b7fcd3"
+      ]
+    },
+    {
+      "claim_id": "4b40a6be-cb7d-49b6-9ac7-7a8080961c35",
+      "statement": "Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of autonomous agentic workflows in 2026, while 69% remained in pilot or sandbox stages due to hallucination and auditability concerns.",
+      "status": "CONFLICTED",
+      "confidence": 0.445,
+      "evidence_ids": [
+        "4542b9dd-3223-417a-a97b-62b58c563250"
+      ]
+    }
+  ],
+  "evidence_backed_analysis": "- **SUPPORTED** (confidence 0.98): Primary competitors cited in the filing include Nebula Data Systems and Vertex Cloud Platforms. [ev:9427fd1a-1607-4f06-a6ff-44e258ed73dc]\n- **CONFLICTED** (confidence 0.45): Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven by customer support automation and internal research copilots. [ev:cdc89ab7-971e-4c6b-82e7-a1a7cb2726ad]\n- **CONFLICTED** (confidence 0.45): Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting with higher analyst estimates because many firms deferred production rollouts. [ev:11a59701-4a8e-4ed5-be8b-18ea6a343f23]\n- **CONFLICTED** (confidence 0.45): For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, engineers frequently prefer explicit DAG or state-graph orchestration. [ev:263a997c-39a1-479d-b320-5117e3357003]\n- **SUPPORTED** (confidence 0.98): Acme Cloud Corp reported FY2026 annual revenue of 1,240 million USD, up from 980 million USD in FY2025, representing 26.5% year-over-year growth with a gross margin of 74%. [ev:788bf5aa-5407-46a6-b621-f2f3312cb642]\n- **SUPPORTED** (confidence 0.98): Key disclosed risks include customer concentration (top 5 customers represent 28% of ARR), rising GPU inference costs, and intense competition from hyperscale cloud providers. [ev:06a27793-3baa-4b62-8cf9-8834f5e5d8e6]\n- **SUPPORTED** (confidence 0.91): CrewAI focuses on rapid prototyping of role-playing agent teams with sequential and hierarchical task delegation. [ev:815b79b3-52a0-4490-8094-50410b7642d7]\n- **CONFLICTED** (confidence 0.45): Northstar Tech Research reports that 68% of surveyed Fortune 1000 enterprises deployed at least one production agentic AI workflow by Q2 2026. [ev:c8f7f00f-d348-4d92-8ab0-3758a1b7fcd3]\n- **CONFLICTED** (confidence 0.45): Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of autonomous agentic workflows in 2026, while 69% remained in pilot or sandbox stages due to hallucination and auditability concerns. [ev:4542b9dd-3223-417a-a97b-62b58c563250]",
+  "comparisons_matrix": [
+    {
+      "metric": "Acme FY2026 YoY Revenue Growth (%)",
+      "computed_value": 26.53,
+      "formula": "((1240 - 980) / 980) * 100"
+    }
+  ],
+  "risks_and_counterarguments": [
+    "Key disclosed risks include customer concentration (top 5 customers represent 28% of ARR), rising GPU inference costs, and intense competition from hyperscale cloud providers. [ev:06a27793-3baa-4b62-8cf9-8834f5e5d8e6]",
+    "Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of autonomous agentic workflows in 2026, while 69% remained in pilot or sandbox stages due to hallucination and auditability concerns. [ev:4542b9dd-3223-417a-a97b-62b58c563250]"
+  ],
+  "conflicting_evidence_and_uncertainty": [
+    "Material disagreement on enterprise, orchestration: 'Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting wit' vs 'For regulated enterprise workflows requiring deterministic citation gates and pause/resume state inspection, e' \u2014 Sources diverge on methodology, scope, or reporting period; both figures are preserved with reduced confidence rather than choosing one silently.",
+    "Material disagreement on analyst, enterprise, firm, grew: 'Analyst Firm B estimates enterprise AI orchestration spending grew 19% year-over-year in 2026, conflicting wit' vs 'Analyst Firm A estimates enterprise AI orchestration software spending grew 42% year-over-year in 2026, driven' \u2014 Sources diverge on methodology, scope, or reporting period; both figures are preserved with reduced confidence rather than choosing one silently.",
+    "Material disagreement on agentic, enterprises, production: 'Meridian Risk Institute found that only 31% of surveyed enterprises achieved full production deployment of aut' vs 'Northstar Tech Research reports that 68% of surveyed Fortune 1000 enterprises deployed at least one production' \u2014 Sources diverge on methodology, scope, or reporting period; both figures are preserved with reduced confidence rather than choosing one silently."
+  ],
+  "recommendations": [
+    "Review any CONFLICTED or OUTDATED claims in the Evidence Explorer before making high-stakes decisions.",
+    "Re-run targeted follow-up tasks if additional primary filings or real-time feeds are added to the allowlist."
+  ],
+  "open_questions_and_gaps": [
+    "No critical evidence gaps detected within the configured task scope."
+  ],
+  "sources": [
+    {
+      "source_id": "397f164d-11c2-47c9-aa5d-082c73c29785",
+      "title": "Enterprise AI Platform Adoption Survey 2026 (Analyst Firm A)",
+      "uri": "kb://ai-market-adoption-report-a-2026",
+      "publisher": "Northstar Tech Research",
+      "source_type": "curated_kb",
+      "authority_score": 0.76,
+      "published_at": "2026-05-20T00:00:00",
+      "retrieved_at": "2026-12-14T12:55:00.939996",
+      "content_hash": "4a85771d4e9a2c18346c74a1c5e3d26661dd2f583726f360a2dd5caad5f26ce6"
+    },
+    {
+      "source_id": "59b9d976-6055-4122-8b84-02f2f5fc232e",
+      "title": "Enterprise GenAI Governance & ROI Audit 2026 (Analyst Firm B)",
+      "uri": "kb://ai-market-adoption-report-b-2026",
+      "publisher": "Meridian Risk Institute",
+      "source_type": "curated_kb",
+      "authority_score": 0.8,
+      "published_at": "2026-06-01T00:00:00",
+      "retrieved_at": "2026-12-14T12:55:00.949215",
+      "content_hash": "f80c35a1ee3bce1424b9f4fb6113105678b2603af6404c4a1e0483cd9baf44fc"
+    },
+    {
+      "source_id": "9b84680c-f8db-4362-87c4-5535174d0536",
+      "title": "Acme Cloud Corp FY2026 Annual Filing & Risk Summary",
+      "uri": "kb://acme-corp-10k-2026",
+      "publisher": "SEC EDGAR Filings",
+      "source_type": "curated_kb",
+      "authority_score": 0.95,
+      "published_at": "2026-03-28T00:00:00",
+      "retrieved_at": "2026-12-14T12:55:00.958371",
+      "content_hash": "927d1af68638d31b1b682651ba4c9f1e2493421a4587691e99fbf4361c835799"
+    },
+    {
+      "source_id": "439ebd19-19b3-4f71-8cf8-987c510818cb",
+      "title": "CrewAI Role-Based Multi-Agent Framework Evaluation",
+      "uri": "kb://crewai-framework-overview-2026",
+      "publisher": "Enterprise AI Engineering Review",
+      "source_type": "curated_kb",
+      "authority_score": 0.78,
+      "published_at": "2026-02-10T00:00:00",
+      "retrieved_at": "2026-12-14T12:55:00.997534",
+      "content_hash": "323867be2d816992b0669c7177b26ee1fc6d0f34fafe63cb119efb0728daee23"
+    }
+  ],
+  "cited_evidence_ids": [
+    "9427fd1a-1607-4f06-a6ff-44e258ed73dc",
+    "cdc89ab7-971e-4c6b-82e7-a1a7cb2726ad",
+    "11a59701-4a8e-4ed5-be8b-18ea6a343f23",
+    "263a997c-39a1-479d-b320-5117e3357003",
+    "788bf5aa-5407-46a6-b621-f2f3312cb642",
+    "06a27793-3baa-4b62-8cf9-8834f5e5d8e6",
+    "815b79b3-52a0-4490-8094-50410b7642d7",
+    "c8f7f00f-d348-4d92-8ab0-3758a1b7fcd3",
+    "4542b9dd-3223-417a-a97b-62b58c563250"
+  ],
+  "cited_claim_ids": [
+    "16660d37-6d4a-431e-bb5c-f6fc06b48009",
+    "1f251368-9737-49ef-893e-cb5e2d744292",
+    "187d4764-2791-4155-9bf2-b12c21153274",
+    "420c9a03-12e4-4b8c-b3bd-42f3556257ca",
+    "de1e7942-b0f4-40b9-bae3-92eeca7ccf95",
+    "f4f5279d-84f0-4965-9837-106c48adfbaf",
+    "372ad926-9dd9-4fd3-8d05-8ec4e5cb03fc",
+    "13c23488-bb06-4844-a6a2-a24d6e6ae06b",
+    "4b40a6be-cb7d-49b6-9ac7-7a8080961c35"
+  ]
+}

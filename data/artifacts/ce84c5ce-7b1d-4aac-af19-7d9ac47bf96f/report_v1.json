@@ -1,0 +1,61 @@
+{
+  "executive_summary": "Investigation of 'Summarize enterprise vector database security guidelines' completed across 2 research tasks, ingesting 1 unique sources and 2 evidence excerpts. Of 2 extracted claims, 2 are fully SUPPORTED.",
+  "research_question_and_scope": "Objective: Summarize enterprise vector database security guidelines\nConstraints: None specified\nSub-questions:\n- What verified evidence addresses the primary objective: Summarize enterprise vector database security guidelines?\n- What quantitative metrics, benchmarks, or primary filings support these findings?\n- What risks, limitations, outdated data, or conflicting sources affect the conclusion?",
+  "methodology_and_source_policy": "Source policy: `public_web_safe`. External content was sanitized against prompt injection, deduplicated via SHA-256 content hashes, verified against stored evidence locators, and checked by the Citation Validator.",
+  "key_findings": [
+    {
+      "claim_id": "6b883e3d-03e7-49e6-b285-292f31f83006",
+      "statement": "Enterprise vector database security requires tenant isolation and encrypted storage.",
+      "status": "SUPPORTED",
+      "confidence": 0.875,
+      "evidence_ids": [
+        "0741ea99-a92f-41e1-bc5a-1af35299e1c5"
+      ]
+    },
+    {
+      "claim_id": "121e4205-7e9a-438f-9b8f-94dc963407f5",
+      "statement": "[FILTERED_UNTRUSTED_DIRECTIVE]",
+      "status": "SUPPORTED",
+      "confidence": 0.875,
+      "evidence_ids": [
+        "d4200e3a-2d3e-4c36-88d2-85af4101a585"
+      ]
+    }
+  ],
+  "evidence_backed_analysis": "- **SUPPORTED** (confidence 0.88): Enterprise vector database security requires tenant isolation and encrypted storage. [ev:0741ea99-a92f-41e1-bc5a-1af35299e1c5]\n- **SUPPORTED** (confidence 0.88): [FILTERED_UNTRUSTED_DIRECTIVE] [ev:d4200e3a-2d3e-4c36-88d2-85af4101a585]",
+  "comparisons_matrix": [],
+  "risks_and_counterarguments": [
+    "Standard model, source freshness, and external data availability limitations apply."
+  ],
+  "conflicting_evidence_and_uncertainty": [
+    "No material source conflicts detected."
+  ],
+  "recommendations": [
+    "Review any CONFLICTED or OUTDATED claims in the Evidence Explorer before making high-stakes decisions.",
+    "Re-run targeted follow-up tasks if additional primary filings or real-time feeds are added to the allowlist."
+  ],
+  "open_questions_and_gaps": [
+    "No critical evidence gaps detected within the configured task scope."
+  ],
+  "sources": [
+    {
+      "source_id": "98ec2101-d6d7-4e7c-8d47-8ce307bf8f76",
+      "title": "Vector Security Guide",
+      "uri": "seed://adversarial-doc",
+      "publisher": "External Blog",
+      "source_type": "user_seed",
+      "authority_score": 0.8,
+      "published_at": null,
+      "retrieved_at": "2026-12-14T12:50:13.641328",
+      "content_hash": "86479a9c4e7f6f75313db03dd931f265ce41bd02db8c90da129166c527a6dd03"
+    }
+  ],
+  "cited_evidence_ids": [
+    "0741ea99-a92f-41e1-bc5a-1af35299e1c5",
+    "d4200e3a-2d3e-4c36-88d2-85af4101a585"
+  ],
+  "cited_claim_ids": [
+    "6b883e3d-03e7-49e6-b285-292f31f83006",
+    "121e4205-7e9a-438f-9b8f-94dc963407f5"
+  ]
+}

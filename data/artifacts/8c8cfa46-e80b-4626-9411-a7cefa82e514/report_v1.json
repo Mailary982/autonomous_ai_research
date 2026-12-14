@@ -1,0 +1,10 @@
+{
+  "mode": "single_agent",
+  "objective": "Evaluate pgvector hybrid search recall benefits",
+  "findings": [
+    "- pgvector hybrid search combines cosine similarity and lexical overlap for higher recall. [ev:195ab10a-b9f3-456c-b51a-ff70a5f69cdf]"
+  ],
+  "sources": [
+    "seed://mirror-a"
+  ]
+}
